@@ -1,0 +1,18 @@
+{
+  "icon_size": 40,
+  "magnification": true,
+  "magnification_scale": 1.38,
+  "hover_lift_px": 14,
+  "corner_radius": 16,
+  "bottom_margin": 0,
+  "dock_opacity": 0.78,
+  "auto_hide": true,
+  "hide_windows_taskbar": true,
+  "show_duration_ms": 95,
+  "hide_duration_ms": 65,
+  "trigger_edge_px": 3,
+  "show_running_unpinned": true,
+  "show_tray_icon": true,
+  "auto_start_windows": true,
+  "pinned_apps": []
+}
